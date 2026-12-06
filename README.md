@@ -14,3 +14,5 @@ python3 main.py
 ```
 
 It writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+The office goldfish has final say on every ship decision.
